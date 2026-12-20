@@ -10,6 +10,8 @@ I am excited to share that I have received an internship offer from CodeAlpha fo
 
 ### Offer Letter
 My official internship offer letter is included in this repository.
+[Uploading CodeAlpha_Offer_Letter_Thilak_S_M.pdf…]()
+
 
 ### Goal
 To improve my UI/UX design skills, gain practical experience, and work on real-world design projects using Figma.
